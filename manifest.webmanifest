@@ -1,0 +1,18 @@
+{
+  "name": "Relevo",
+  "short_name": "Relevo",
+  "description": "El rol de limpieza de la casa, en el teléfono de todos.",
+  "lang": "es-CR",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#BDE3E8",
+  "theme_color": "#BDE3E8",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
