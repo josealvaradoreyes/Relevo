@@ -1,5 +1,5 @@
 // Guarda la app para que abra sin internet. Los datos no pasan por aquí: los maneja la app.
-const VERSION = 'relevo-53da658914';
+const VERSION = 'relevo-880c6cf4e2';
 const PIEZAS = ['./', 'index.html', 'app.js', 'app.css', 'manifest.webmanifest', 'paytone.woff2', 'rubik.woff2', 'icono-192.png', 'apple-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(PIEZAS.map(p => new Request(p, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('relevo-') && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())));
